@@ -1,0 +1,4 @@
+jwt:
+  private-key-path: file:config/jwt-private.pem
+  public-key-path: file:config/jwt-public.pem
+  expiration-ms: 600000
